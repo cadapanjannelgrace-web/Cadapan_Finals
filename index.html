@@ -1,92 +1,100 @@
 <!DOCTYPE html>
-<html>
+<html lang="en">
 <head>
-    <title>Flower Shop</title>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="theme-color" content="#fff8f5">
+    <meta name="description" content="Thoughtfully arranged blooms for life's sweetest moments.">
+    <title>Petal &amp; Flutter | Flowers for lovely days</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="styles.css">
+    <script src="script.js" defer></script>
 </head>
-
 <body>
+    <div class="announcement">A little love, delivered fresh <span aria-hidden="true">♡</span> Free delivery on orders over ₱1,500</div>
 
-    <header>
-        <h1>🌸 Flower Shop</h1>
-        <nav>
+    <header class="site-header">
+        <a class="wordmark" href="#home" aria-label="Petal and Flutter home"><span class="wordmark-flower" aria-hidden="true">✿</span> petal <span class="wordmark-amp">&amp;</span> flutter</a>
+        <nav class="main-nav" aria-label="Main navigation">
             <a href="#home">Home</a>
-            <a href="#flowers">Flowers</a>
-            <a href="#shop">Shop</a>
+            <a href="#shop">The flower bar</a>
+            <a href="#about">Our little story</a>
         </nav>
+        <button class="cart-trigger" type="button" data-open-cart aria-label="Open shopping bag">Bag <span class="cart-count" data-cart-count>0</span></button>
     </header>
 
-    <section id="home">
-        <h1>Start Your Day With a Flower</h1>
-        <p>Fresh flowers, brighter mood!</p>
+    <main>
+        <section class="hero" id="home">
+            <div class="hero-copy">
+                <p class="eyebrow"><span aria-hidden="true">✳</span> FLOWERS FOR YOUR SOFTEST MOMENTS</p>
+                <h1>A little bloom<br>goes a <em>long way.</em></h1>
+                <p class="hero-description">Hand-tied with heart, wrapped in a little wonder. Find the flowers that feel like you.</p>
+                <a class="button button-dark" href="#shop">Find your flowers <span aria-hidden="true">↗</span></a>
+                <div class="hero-note"><span class="note-flower" aria-hidden="true">❀</span><span>Made fresh, just for you<br><strong>From our flower bar to your door</strong></span></div>
+            </div>
+            <div class="hero-art">
+                <img class="hero-image" src="https://images.unsplash.com/photo-1520763185298-1b434c919102?auto=format&amp;fit=crop&amp;w=1100&amp;q=85" alt="A joyful, pastel bouquet of fresh garden flowers">
+                <span class="hero-sticker" aria-hidden="true">a little<br>flower<br>magic <span>♡</span></span>
+                <span class="butterfly butterfly-one" aria-hidden="true">🦋</span>
+                <span class="butterfly butterfly-two" aria-hidden="true">🦋</span>
+                <span class="hero-caption">Grown with love, gathered with care.</span>
+            </div>
+        </section>
 
-        <button onclick="location.href='#flowers'">
-            View Different Kinds of Flowers
-        </button>
+        <section class="shop-section" id="shop">
+            <div class="section-heading">
+                <div>
+                    <p class="eyebrow">A FRESH PICK, JUST FOR YOU</p>
+                    <h2>The flower bar <span aria-hidden="true">✿</span></h2>
+                </div>
+                <p>Little gestures, lovely bouquets.<br>Choose a bunch and make someone's day.</p>
+            </div>
+            <div class="product-grid">
+                <article class="product-card">
+                    <div class="product-image-wrap"><img src="https://images.unsplash.com/photo-1494972308805-463bc619d34e?auto=format&amp;fit=crop&amp;w=700&amp;q=85" alt="A hand-tied bouquet of red roses" loading="lazy"><span class="product-tag">THE CLASSIC</span></div>
+                    <div class="product-info"><div><h3>Rosy Romance</h3><p>Velvety red roses</p></div><span class="product-price">₱299</span></div>
+                    <button class="add-button" type="button" data-add-to-cart data-name="Rosy Romance" data-price="299">Add to bag <span aria-hidden="true">＋</span></button>
+                </article>
+                <article class="product-card">
+                    <div class="product-image-wrap"><img src="https://images.unsplash.com/photo-1508610048659-a06b669e3321?auto=format&amp;fit=crop&amp;w=700&amp;q=85" alt="Bright golden sunflowers" loading="lazy"><span class="product-tag">SUNSHINE PICK</span></div>
+                    <div class="product-info"><div><h3>Sunny Side Up</h3><p>Golden happy sunflowers</p></div><span class="product-price">₱249</span></div>
+                    <button class="add-button" type="button" data-add-to-cart data-name="Sunny Side Up" data-price="249">Add to bag <span aria-hidden="true">＋</span></button>
+                </article>
+                <article class="product-card">
+                    <div class="product-image-wrap"><img src="https://images.unsplash.com/photo-1490750967868-88aa4486c946?auto=format&amp;fit=crop&amp;w=700&amp;q=85" alt="Soft pink flowers in full bloom" loading="lazy"><span class="product-tag">A LITTLE DAYDREAM</span></div>
+                    <div class="product-info"><div><h3>Pink Daydream</h3><p>Pretty pink garden blooms</p></div><span class="product-price">₱279</span></div>
+                    <button class="add-button" type="button" data-add-to-cart data-name="Pink Daydream" data-price="279">Add to bag <span aria-hidden="true">＋</span></button>
+                </article>
+                <article class="product-card">
+                    <div class="product-image-wrap"><img src="https://images.unsplash.com/photo-1525310072745-f49212b5ac6d?auto=format&amp;fit=crop&amp;w=700&amp;q=85" alt="A colorful mixed bouquet of seasonal flowers" loading="lazy"><span class="product-tag">THE HAPPY MIX</span></div>
+                    <div class="product-info"><div><h3>Flutter By</h3><p>A little bit of everything</p></div><span class="product-price">₱259</span></div>
+                    <button class="add-button" type="button" data-add-to-cart data-name="Flutter By" data-price="259">Add to bag <span aria-hidden="true">＋</span></button>
+                </article>
+            </div>
+        </section>
 
-        <button onclick="location.href='#shop'">
-            Buy Now
-        </button>
-    </section>
+        <section class="story-section" id="about">
+            <span class="story-butterfly" aria-hidden="true">🦋</span>
+            <p class="eyebrow">A NOTE FROM OUR LITTLE SHOP</p>
+            <h2>Every bouquet has<br>a little <em>love tucked in.</em></h2>
+            <p class="story-copy">We believe flowers don't need a reason. Our blooms are picked with care, wrapped by hand, and sent off to make an ordinary day feel a little more lovely.</p>
+            <a href="#shop" class="story-link">Pick a little happiness <span aria-hidden="true">→</span></a>
+        </section>
+    </main>
 
-    <section id="flowers">
-        <h1>Our Different Kinds of Flowers</h1>
-
-        <div>
-            <img src="https://images.unsplash.com/photo-1494972308805-463bc619d34e?w=300" width="200">
-            <h3>Red Roses</h3>
-            <p>Beautiful red roses.</p>
-        </div>
-
-        <div>
-            <img src="https://images.unsplash.com/photo-1597848212624-e6d8d5c6f7b8?w=300" width="200">
-            <h3>Sunflowers</h3>
-            <p>Bright and happy flowers.</p>
-        </div>
-
-        <div>
-            <img src="https://images.unsplash.com/photo-1490750967868-88aa4486c946?w=300" width="200">
-            <h3>Pink Flowers</h3>
-            <p>Lovely pink flowers.</p>
-        </div>
-
-        <div>
-            <img src="https://images.unsplash.com/photo-1525310072745-f49212b5ac6d?w=300" width="200">
-            <h3>Mixed Bouquet</h3>
-            <p>Different flowers in one bouquet.</p>
-        </div>
-    </section>
-
-    <section id="shop">
-        <h1>Buy Your Favorite Flowers</h1>
-
-        <div>
-            <h3>Red Roses</h3>
-            <p>Price: ₱299</p>
-            <button onclick="alert('You selected Red Roses!')">Buy Now</button>
-        </div>
-
-        <div>
-            <h3>Sunflowers</h3>
-            <p>Price: ₱249</p>
-            <button onclick="alert('You selected Sunflowers!')">Buy Now</button>
-        </div>
-
-        <div>
-            <h3>Pink Flowers</h3>
-            <p>Price: ₱279</p>
-            <button onclick="alert('You selected Pink Flowers!')">Buy Now</button>
-        </div>
-
-        <div>
-            <h3>Mixed Bouquet</h3>
-            <p>Price: ₱259</p>
-            <button onclick="alert('You selected Mixed Bouquet!')">Buy Now</button>
-        </div>
-    </section>
-
-    <footer>
-        <p>© 2026 Flower Shop | Fresh Flowers for Everyone</p>
+    <footer class="site-footer">
+        <a class="wordmark footer-wordmark" href="#home"><span class="wordmark-flower" aria-hidden="true">✿</span> petal <span class="wordmark-amp">&amp;</span> flutter</a>
+        <p>Fresh flowers for the feeling-everything days.</p>
+        <span>© 2026 Petal &amp; Flutter. Made with love.</span>
     </footer>
 
+    <dialog class="cart-dialog" data-cart-dialog aria-labelledby="cart-title">
+        <div class="cart-heading"><div><p class="eyebrow">YOUR FLOWER HAUL</p><h2 id="cart-title">Little lovelies <span aria-hidden="true">♡</span></h2></div><button class="close-cart" type="button" data-close-cart aria-label="Close shopping bag">×</button></div>
+        <div class="cart-items" data-cart-items><p class="cart-empty">Your bag is waiting for a little bloom. <span aria-hidden="true">✿</span></p></div>
+        <div class="cart-footer"><div class="cart-total"><span>Subtotal</span><strong data-cart-total>₱0</strong></div><button class="button button-dark checkout-button" type="button" data-checkout>Continue to checkout <span aria-hidden="true">→</span></button></div>
+    </dialog>
+    <div class="toast" data-toast role="status" aria-live="polite"></div>
 </body>
 </html>
